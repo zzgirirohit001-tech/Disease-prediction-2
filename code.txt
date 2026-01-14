@@ -1,0 +1,12 @@
+python -m streamlit run streamlit_app.py
+
+
+
+cd C:\Users\giris\Desktop\Chronicapp.py
+
+
+python check_accuracy.py
+
+
+
+python -m streamlit run streamlit_app2.py
